@@ -47,12 +47,12 @@ Total: **19,068** lines of code across **113** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 2 | 0 | 1 | 2 |
-| last60d | 2026-10-14 | 1 | 1 | 3 | 0 | 4 | 10 |
-| 90d | 2026-09-14 | 1 | 3 | 3 | 0 | 4 | 16 |
-| last180d | 2026-06-16 | 2 | 12 | 6 | 1 | 6 | 43 |
-| 360d | 2025-12-18 | 4 | 36 | 14 | 9 | 12 | 84 |
-| last720d | 2024-12-23 | 20 | 104 | 17 | 40 | 29 | 328 |
+| 30d | 2026-11-14 | 0 | 0 | 2 | 0 | 1 | 2 |
+| last60d | 2026-10-15 | 1 | 1 | 3 | 0 | 3 | 10 |
+| 90d | 2026-09-15 | 1 | 3 | 3 | 0 | 4 | 16 |
+| last180d | 2026-06-17 | 2 | 12 | 6 | 1 | 6 | 43 |
+| 360d | 2025-12-19 | 4 | 36 | 14 | 9 | 12 | 84 |
+| last720d | 2024-12-24 | 20 | 104 | 17 | 40 | 29 | 328 |
 
 ## Release assets
 
@@ -64,6 +64,18 @@ Total: **19,068** lines of code across **113** files in the top 5 languages.
 | [gitu-v0.44.0-x86_64-unknown-linux-gnu.zip](https://github.com/altsem/gitu/releases/download/v0.44.0/gitu-v0.44.0-x86_64-unknown-linux-gnu.zip) | 6.4 MiB | `native/linux/x64/glibc` |
 | [gitu-v0.44.0-x86_64-unknown-linux-musl.zip](https://github.com/altsem/gitu/releases/download/v0.44.0/gitu-v0.44.0-x86_64-unknown-linux-musl.zip) | 6.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **31** distros on [repology.org](https://repology.org/project/gitu). **18** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.44.0` | ✅ latest |
+| Homebrew | `0.44.0` | ✅ latest |
+| Nix unstable | `0.44.0` | ✅ latest |
+| Void | `0.43.0` | ⚠️ outdated |
+| Alpine edge | `0.44.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gitu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +85,4 @@ Install metadata for gitu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:35:14Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:22:12Z._
