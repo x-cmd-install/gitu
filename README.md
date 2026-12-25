@@ -37,22 +37,22 @@ Total: **19,068** lines of code across **113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,992 · **Forks**: 178 · **Open issues**: 172 · **Contributors**: 52
+- **Stars**: 2,995 · **Forks**: 179 · **Open issues**: 172 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 209 · **Open PRs**: 20 · **Closed issues**: 123 · **Open issues**: 49 · **Commits**: 1245
+- **Releases**: 57 · **Merged PRs**: 209 · **Open PRs**: 21 · **Closed issues**: 123 · **Open issues**: 49 · **Commits**: 1245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 1 | 1 | 6 | 0 | 2 | 7 |
-| 90d | 2026-09-25 | 1 | 2 | 6 | 0 | 4 | 13 |
-| last180d | 2026-06-27 | 2 | 12 | 9 | 1 | 5 | 43 |
-| 360d | 2025-12-29 | 4 | 35 | 17 | 9 | 12 | 80 |
-| last720d | 2025-01-03 | 20 | 104 | 20 | 40 | 28 | 328 |
+| 30d | 2026-11-25 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 1 | 0 | 7 | 0 | 2 | 7 |
+| 90d | 2026-09-26 | 1 | 1 | 7 | 0 | 4 | 13 |
+| last180d | 2026-06-28 | 2 | 12 | 10 | 1 | 5 | 43 |
+| 360d | 2025-12-30 | 4 | 35 | 18 | 9 | 12 | 80 |
+| last720d | 2025-01-04 | 20 | 104 | 21 | 40 | 28 | 328 |
 
 ## Release assets
 
@@ -64,6 +64,18 @@ Total: **19,068** lines of code across **113** files in the top 5 languages.
 | [gitu-v0.44.0-x86_64-unknown-linux-gnu.zip](https://github.com/altsem/gitu/releases/download/v0.44.0/gitu-v0.44.0-x86_64-unknown-linux-gnu.zip) | 6.4 MiB | `native/linux/x64/glibc` |
 | [gitu-v0.44.0-x86_64-unknown-linux-musl.zip](https://github.com/altsem/gitu/releases/download/v0.44.0/gitu-v0.44.0-x86_64-unknown-linux-musl.zip) | 6.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **32** distros on [repology.org](https://repology.org/project/gitu). **20** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.44.0` | ✅ latest |
+| Homebrew | `0.44.0` | ✅ latest |
+| Nix unstable | `0.44.0` | ✅ latest |
+| Void | `0.44.0` | ✅ latest |
+| Alpine edge | `0.44.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gitu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +85,4 @@ Install metadata for gitu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:51Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:00:17Z._
