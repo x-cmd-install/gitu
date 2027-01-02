@@ -37,22 +37,22 @@ Total: **19,068** lines of code across **113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,000 · **Forks**: 178 · **Open issues**: 173 · **Contributors**: 52
+- **Stars**: 3,000 · **Forks**: 179 · **Open issues**: 173 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 209 · **Open PRs**: 19 · **Closed issues**: 123 · **Open issues**: 50 · **Commits**: 1245
+- **Releases**: 57 · **Merged PRs**: 209 · **Open PRs**: 20 · **Closed issues**: 123 · **Open issues**: 50 · **Commits**: 1245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 5 | 0 | 3 | 3 |
-| 90d | 2026-10-03 | 1 | 1 | 5 | 0 | 5 | 11 |
-| last180d | 2026-07-05 | 2 | 12 | 8 | 1 | 6 | 43 |
-| 360d | 2026-01-06 | 4 | 27 | 15 | 9 | 13 | 70 |
-| last720d | 2025-01-11 | 20 | 104 | 19 | 40 | 29 | 328 |
+| 30d | 2026-12-03 | 0 | 0 | 4 | 0 | 2 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 6 | 0 | 3 | 3 |
+| 90d | 2026-10-04 | 1 | 1 | 6 | 0 | 5 | 11 |
+| last180d | 2026-07-06 | 2 | 12 | 9 | 1 | 6 | 43 |
+| 360d | 2026-01-07 | 4 | 27 | 16 | 9 | 13 | 70 |
+| last720d | 2025-01-12 | 20 | 104 | 20 | 40 | 29 | 328 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gitu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:55:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:15:52Z._
